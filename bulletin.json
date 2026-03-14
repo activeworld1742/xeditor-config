@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "title_en": "Welcome to XEditor",
+  "title_zh": "欢迎使用 XEditor",
+  "body_en": "XEditor is now live!",
+  "body_zh": "XEditor 已上线！",
+  "link": "https://github.com/activeworld1742/xeditor-config",
+  "mode": "notice",
+  "dismissible": true,
+  "start_at": "2026-03-14T07:08:25Z",
+  "end_at": "2026-12-31T23:59:59Z"
+}
